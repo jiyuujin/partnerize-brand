@@ -50,11 +50,11 @@ const isHovered = ref(false);
           </svg>
         </a>
         <a
-          href="https://form-app-website.pages.dev/survey/xDp8uIhPAFWB70k4sTJC"
+          href="https://partnerize-app-website.pages.dev/"
           target="_blank"
           class="px-8 py-4 bg-white text-blue-600 rounded-xl hover:bg-gray-50 transition-colors font-semibold text-lg border-2 border-blue-600 flex items-center justify-center"
         >
-          フィードバックへの動線
+          プロダクトへ移動する
         </a>
       </div>
     </div>
