@@ -8,21 +8,21 @@
       </p>
       <div class="flex flex-col sm:flex-row gap-4 justify-center">
         <a
-          href="https://form-app-website.pages.dev/survey/R9x9EkhrJoZTQ9Wy9gQF"
+          href="https://partnerize-app-website.pages.dev/"
           target="_blank"
           class="px-10 py-4 bg-blue-600 text-white rounded-xl hover:bg-blue-700 transition-all font-semibold text-lg shadow-lg hover:shadow-xl hover:scale-105 inline-flex items-center gap-2"
         >
-          無料で試用を申し込む
+          プロダクトへ移動する
           <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
           </svg>
         </a>
         <a
-          href="https://partnerize-app-website.pages.dev/"
+          href="https://form-app-website.pages.dev/survey/xDp8uIhPAFWB70k4sTJC"
           target="_blank"
           class="px-8 py-4 bg-white text-blue-600 rounded-xl hover:bg-gray-50 transition-colors font-semibold text-lg border-2 border-blue-600 flex items-center justify-center"
         >
-          プロダクトへ移動する
+          フィードバックを送信する
         </a>
       </div>
     </div>
