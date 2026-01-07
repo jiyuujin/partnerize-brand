@@ -1,3 +1,7 @@
+<script setup lang="ts">
+import { title } from '@/utils/constants';
+</script>
+
 <template>
   <footer class="border-t border-gray-200 bg-white">
     <div class="max-w-6xl mx-auto px-6 py-8">
@@ -13,7 +17,9 @@
               />
             </svg>
           </div>
-          <span class="font-bold text-gray-900">Partnerize App</span>
+          <span class="font-bold text-gray-900">
+            {{ title }}
+          </span>
         </div>
         <p class="text-gray-600 text-sm">© 2026 nekohack inc. All rights reserved.</p>
       </div>
