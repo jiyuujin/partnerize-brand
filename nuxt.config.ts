@@ -2,7 +2,7 @@
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   devtools: { enabled: true },
-  modules: ['@nuxtjs/tailwindcss'],
+  modules: ['@nuxtjs/tailwindcss', 'nuxt-svgo'],
   app: {
     head: {
       link: [
@@ -12,5 +12,8 @@ export default defineNuxtConfig({
         },
       ],
     },
+  },
+  svgo: {
+    autoImportPath: './assets/logo/',
   },
 });

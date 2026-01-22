@@ -8,14 +8,9 @@ const isHovered = ref(false);
   <section class="max-w-6xl mx-auto px-6 pt-20 pb-24">
     <div class="text-center max-w-4xl mx-auto">
       <div class="inline-flex items-center gap-2 px-4 py-2 bg-blue-100 text-blue-700 rounded-full text-sm font-medium mb-6">
-        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-          <path
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            stroke-width="2"
-            d="M12 3v3m0 12v3m9-9h-3M6 12H3m15.364-6.364l-2.121 2.121M7.757 16.243l-2.121 2.121M16.243 16.243l2.121 2.121M7.757 7.757L5.636 5.636"
-          />
-        </svg>
+        <div class="w-8 h-8 bg-transparent flex items-center justify-center p-1.5">
+          <LogoFocus class="w-full h-full" />
+        </div>
         カンファレンス運営を、もっとスマートに
       </div>
 
