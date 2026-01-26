@@ -1,4 +1,7 @@
-export const title = 'Partnerize App';
+export const title = 'Tracc';
+
+// export const domain = 'partnerize-app-website.pages.dev';
+export const domain = 'tracc.jp';
 
 export const features = [
   {
