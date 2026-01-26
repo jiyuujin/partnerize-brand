@@ -7,7 +7,7 @@ const isHovered = ref(false);
 <template>
   <section class="max-w-6xl mx-auto px-6 pt-20 pb-24">
     <div class="text-center max-w-4xl mx-auto">
-      <div class="inline-flex items-center gap-2 px-4 py-2 bg-blue-100 text-blue-700 rounded-full text-sm font-medium mb-6">
+      <div class="inline-flex items-center gap-2 px-4 py-2 bg-mint-pale text-gray-dark rounded-full text-sm font-medium mb-6">
         <div class="w-8 h-8 bg-transparent flex items-center justify-center p-1.5">
           <LogoFocus class="w-full h-full" />
         </div>
@@ -16,11 +16,11 @@ const isHovered = ref(false);
 
       <h1 class="text-5xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
         スポンサー管理を<br />
-        <span class="bg-gradient-to-r from-blue-600 to-blue-400 bg-clip-text text-transparent"> 一つのプラットフォームで </span>
+        <span class="bg-mint-deep bg-clip-text text-transparent"> 一つのプラットフォームで </span>
       </h1>
 
       <p class="text-xl text-gray-600 mb-10 leading-relaxed">
-        Partnerize Appは、カンファレンス運営チームのスポンサー対応を劇的に効率化します。<br />
+        Traccは、カンファレンス運営チームのスポンサー対応を劇的に効率化します。<br />
         煩雑な管理業務から解放され、本当に大切なことに集中できます。
       </p>
 
@@ -28,7 +28,7 @@ const isHovered = ref(false);
         <a
           href="https://form-app-website.pages.dev/survey/R9x9EkhrJoZTQ9Wy9gQF"
           target="_blank"
-          class="px-8 py-4 bg-blue-600 text-white rounded-xl hover:bg-blue-700 transition-all font-semibold text-lg shadow-lg shadow-blue-200 hover:shadow-xl hover:scale-105 flex items-center justify-center gap-2"
+          class="px-8 py-4 bg-mint-deep text-white rounded-xl hover:bg-mint transition-all font-semibold text-lg shadow-lg shadow-mint-deep hover:shadow-xl hover:scale-105 flex items-center justify-center gap-2"
           @mouseenter="isHovered = true"
           @mouseleave="isHovered = false"
         >
@@ -47,7 +47,7 @@ const isHovered = ref(false);
         <a
           href="https://partnerize-app-website.pages.dev/"
           target="_blank"
-          class="px-8 py-4 bg-white text-blue-600 rounded-xl hover:bg-gray-50 transition-colors font-semibold text-lg border-2 border-blue-600 flex items-center justify-center"
+          class="px-8 py-4 bg-white text-mint-deep rounded-xl hover:bg-gray-50 transition-colors font-semibold text-lg border-2 border-mint-deep flex items-center justify-center"
         >
           プロダクトへ移動する
         </a>

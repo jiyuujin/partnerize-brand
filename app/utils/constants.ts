@@ -1,4 +1,4 @@
-export const title = 'Partnerize App';
+export const title = 'Tracc';
 
 export const features = [
   {
