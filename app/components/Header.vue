@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { title } from '@/utils/constants';
+const { open } = useChatBot();
 </script>
 
 <template>
@@ -9,17 +9,11 @@ import { title } from '@/utils/constants';
         <div class="w-10 h-10 bg-mint-pale rounded-lg flex items-center justify-center p-1.5">
           <LogoTracc class="w-full h-full" />
         </div>
-        <span class="text-xl font-bold bg-gradient-to-r from-mint-deep to-mint bg-clip-text text-transparent">
-          {{ title }}
-        </span>
+        <BrandTracc />
       </div>
-      <a
-        href="https://form-app-website.pages.dev/survey/R9x9EkhrJoZTQ9Wy9gQF"
-        target="_blank"
-        class="px-5 py-2 bg-mint-deep text-white rounded-lg hover:bg-mint transition-colors font-medium"
-      >
+      <button @click="open" class="px-5 py-2 bg-mint-deep text-white rounded-lg hover:bg-mint transition-colors font-medium">
         試用を申し込む
-      </a>
+      </button>
     </div>
   </header>
 </template>
