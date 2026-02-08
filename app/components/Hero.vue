@@ -3,6 +3,8 @@ import { ref } from 'vue';
 import { domain } from '@/utils/constants';
 
 const isHovered = ref(false);
+
+const { open } = useChatBot();
 </script>
 
 <template>
@@ -15,7 +17,7 @@ const isHovered = ref(false);
         カンファレンス運営を、もっとスマートに
       </div>
 
-      <h1 class="text-5xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
+      <h1 class="text-4xl sm:text-6xl font-bold text-gray-900 mb-6 leading-tight">
         スポンサー管理を<br />
         <span class="bg-mint-deep bg-clip-text text-transparent"> 一つのプラットフォームで </span>
       </h1>
@@ -26,12 +28,11 @@ const isHovered = ref(false);
       </p>
 
       <div class="flex flex-col sm:flex-row gap-4 justify-center">
-        <a
-          href="https://form-app-website.pages.dev/survey/R9x9EkhrJoZTQ9Wy9gQF"
-          target="_blank"
+        <button
           class="px-8 py-4 bg-mint-deep text-white rounded-xl hover:bg-mint transition-all font-semibold text-lg shadow-lg shadow-mint-deep hover:shadow-xl hover:scale-105 flex items-center justify-center gap-2"
           @mouseenter="isHovered = true"
           @mouseleave="isHovered = false"
+          @click="open"
         >
           無料で試用を申し込む
           <svg
@@ -44,7 +45,7 @@ const isHovered = ref(false);
           >
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
           </svg>
-        </a>
+        </button>
         <a
           :href="`https://${domain}/`"
           target="_blank"
