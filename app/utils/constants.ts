@@ -99,3 +99,22 @@ export const apiInfo = {
   swaggerUrl: 'https://api.tracc.jp/docs',
   note: '※ 認証にはAPIキーが必要です。詳細はSwaggerドキュメント内のAuthセクションをご確認ください。',
 };
+
+export const footerLinks = [
+  {
+    label: 'サービス利用規約',
+    url: 'https://drive.google.com/file/d/1C2tVy1NcMkbk9r2YfflNT2CefFAdObmJ/view?usp=share_link',
+  },
+  {
+    label: 'サイト利用規約',
+    url: 'https://drive.google.com/file/d/12ZIju2fImDAzDK7kcAjFUhwWB_rKN4cr/view?usp=share_link',
+  },
+  {
+    label: 'プライバシーポリシー',
+    url: 'https://drive.google.com/file/d/1TEs7UmH_3Bp3Wf-lJ3iFjffezsv2D4E7/view?usp=share_link',
+  },
+  {
+    label: 'API利用ガイドライン',
+    url: 'https://drive.google.com/file/d/1bmWS5Y9TH7t0vD8AfShP1GQ1BvVIuF-V/view?usp=share_link',
+  },
+];
